@@ -141,9 +141,7 @@ Connect WakaTime to auto-generate your weekly coding breakdown here 📊
 # 🏆 GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=dokhepatil&theme=algolia&no-frame=true&margin-w=10"/>
-
+  <img src="https://YOUR-NEW-APP.vercel.app/?username=dokhepatil&theme=algolia&no-frame=true&margin-w=10" />
 </p>
 
 ---
