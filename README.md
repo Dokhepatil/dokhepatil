@@ -139,9 +139,7 @@ Connect WakaTime to auto-generate your weekly coding breakdown here 📊
 # 📊 My Contribution Graph
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dokhepatil&theme=tokyo-night"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dokhepatil&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 
