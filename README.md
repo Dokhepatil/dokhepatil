@@ -236,11 +236,12 @@ Connect WakaTime to auto-generate your weekly coding breakdown here 📊
 <img src="https://readme-jokes.vercel.app/api?theme=tokyonight"/>
 
 ---
-
 # 🌍 Visitors Map
 
 <p align="center">
-<img src="https://profile-counter.glitch.me/dokhepatil/count.svg"/>
+  <a href="https://info.flagcounter.com/YOUR_CODE">
+    <img src="https://s11.flagcounter.com/count2/YOUR_CODE/bg_1A1B27/txt_70A5FD/border_1A1B27/columns_4/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0">
+  </a>
 </p>
 
 ---
