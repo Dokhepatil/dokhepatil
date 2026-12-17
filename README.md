@@ -148,7 +148,7 @@ Connect WakaTime to auto-generate your weekly coding breakdown here 📊
 
 ---
 
-# 📈 Contribution to github
+# 📈 Contribution to GitHub
 
 <p align="center">
   <picture>
