@@ -150,8 +150,6 @@ Connect WakaTime to auto-generate your weekly coding breakdown here 📊
 
 # 📈 Contribution to github
 
-# 📊 My Contribution Graph
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dokhepatil/dokhepatil/output/github-contribution-grid-snake-dark.svg" />
@@ -238,12 +236,10 @@ Connect WakaTime to auto-generate your weekly coding breakdown here 📊
 ---
 # 🌍 Visitors Map
 
-<p align="center">
-  <a href="https://info.flagcounter.com/YOUR_CODE">
-    <img src="https://s11.flagcounter.com/count2/YOUR_CODE/bg_1A1B27/txt_70A5FD/border_1A1B27/columns_4/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0">
-  </a>
-</p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dokhepatil&label=Profile%20Views&color=70a5fd&style=for-the-badge" alt="dokhepatil profile views" />
+</p>
 ---
 
 # ☕ Support My Journey
